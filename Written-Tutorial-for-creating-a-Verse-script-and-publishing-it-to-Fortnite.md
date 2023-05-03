@@ -8,7 +8,8 @@ This is a tutorial on how to create a Verse file and then upload your island to 
 
 4. Write the Verse code
  - 4.1. Add the class SpatialMath by typing >**using { /UnrealEngine.com/Temporary/SpatialMath }**
- - 4.2. Add two variables that can be edited from the UEFN details screen by typing >**@editable Turbine : creative_prop = creative_prop{}** and **@editable RotationsPerSecond : float = 0.5** in the class of the Verse Script
+ - 4.2. Add two variables that can be edited from the UEFN details screen by typing 
+> **@editable Turbine : creative_prop = creative_prop{}** and **@editable RotationsPerSecond : float = 0.5** in the class of the Verse Script
  - 4.3. In the OnBegin method, replace the Hello World code with the code that will move the fan blade. Start by creating a loop with a simple **loop:** and then storing the current position of the fan blade with >**PropTransform := Turbine.GetTransform()**. Next, change the position of the fan blade with the MoveTo method: Turbine.MoveTo(PropTransform.Translation, PropTransform.Rotation.ApplyLocalRotationY(180.0), RotationsPerSecond)**.
  - 4.4. Save the VS code file and return to Unreal Editor for Fortnite. 
 
