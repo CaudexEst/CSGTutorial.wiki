@@ -7,9 +7,9 @@ This is a tutorial on how to create a Verse file and then upload your island to 
 3. Click on the Verse tab at the top of the screen and open the Verse Explorer. Right-click on the folder with the same name as your island and select "Add new Verse file to project". Name the file "Rotating_Fan" and click Create. This should open a new Verse script in VS code.
 
 4. Write the Verse code
- - 4.1. Add the class SpatialMath by typing **using { /UnrealEngine.com/Temporary/SpatialMath }**
- - 4.2. Add two variables that can be edited from the UEFN details screen by typing **@editable Turbine : creative_prop = creative_prop{}** and **@editable RotationsPerSecond : float = 0.5** in the class of the Verse Script
- - 4.3. In the OnBegin method, replace the Hello World code with the code that will move the fan blade. Start by creating a loop with a simple **loop:** and then storing the current position of the fan blade with **PropTransform := Turbine.GetTransform()**. Next, change the position of the fan blade with the MoveTo method: Turbine.MoveTo(PropTransform.Translation, PropTransform.Rotation.ApplyLocalRotationY(180.0), RotationsPerSecond)**.
+ - 4.1. Add the class SpatialMath by typing >**using { /UnrealEngine.com/Temporary/SpatialMath }**
+ - 4.2. Add two variables that can be edited from the UEFN details screen by typing >**@editable Turbine : creative_prop = creative_prop{}** and **@editable RotationsPerSecond : float = 0.5** in the class of the Verse Script
+ - 4.3. In the OnBegin method, replace the Hello World code with the code that will move the fan blade. Start by creating a loop with a simple **loop:** and then storing the current position of the fan blade with >**PropTransform := Turbine.GetTransform()**. Next, change the position of the fan blade with the MoveTo method: Turbine.MoveTo(PropTransform.Translation, PropTransform.Rotation.ApplyLocalRotationY(180.0), RotationsPerSecond)**.
  - 4.4. Save the VS code file and return to Unreal Editor for Fortnite. 
 
 ![image](https://user-images.githubusercontent.com/73377556/235824800-36c01b62-9d6b-425a-90c2-8954030df7c4.png)
